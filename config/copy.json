@@ -25,10 +25,11 @@
   "home": {
     "hero": {
       "eyebrow": "Your favorite seduction",
-      "heading": "German grace.",
+      "heading": "German Beauty Refined with Elegant Grace",
       "headingLines": [
-        "German",
-        "grace."
+        "German Beauty",
+        "Refined with",
+        "Elegant Grace"
       ],
       "body": "A sporty spirit, elegant style, and softly seductive soles. Explore my gallery, official pages, or make a booking request.",
       "primary": "Request a booking",
@@ -336,7 +337,7 @@
     "action": "Reopen entry"
   },
   "footer": {
-    "body": "German grace.",
+    "body": "German Beauty Refined with Elegant Grace",
     "explore": "Explore",
     "destinations": "Official destinations",
     "adults": "Adults 18+ only.",

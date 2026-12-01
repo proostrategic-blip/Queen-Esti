@@ -59,7 +59,7 @@ function renderRoute(route) {
 function skipLink() { return `<a class="skip-link" href="#page-main">${esc(copy.shared.skip)}</a>`; }
 
 function wordmark(className = 'wordmark') {
-  return `<a class="${className}" href="/" aria-label="${esc(copy.shared.homeLinkName)}"><img src="/assets/images/dragon-emblem.png" alt="" width="28" height="28"><span>${esc(site.brand.displayName)}</span></a>`;
+  return `<a class="${className}" href="/" aria-label="${esc(copy.shared.homeLinkName)}"><img src="/assets/images/queen-esti-logo.webp" alt="" width="44" height="26"><span>${esc(site.brand.displayName)}</span></a>`;
 }
 
 function header(path) {
@@ -121,12 +121,12 @@ function homePage() {
   const panels = ['linktree', 'throne'].map(id => destinationPanel(id)).join('');
   return `<section class="home-hero surface-dark"><div class="container hero-grid"><div class="hero-copy">
     <p class="eyebrow hero-eyebrow">${esc(h.hero.eyebrow)}</p>
-    <h1 id="page-title" tabindex="-1" class="type-hero">${esc(h.hero.headingLines[0])}<br>${esc(h.hero.headingLines[1])}</h1>
+    <h1 id="page-title" tabindex="-1" class="type-hero">${h.hero.headingLines.map((line, index) => `<span${index === h.hero.headingLines.length - 1 ? ' class="hero-headline-accent"' : ''}>${esc(line)}</span>`).join('')}</h1>
     <p class="hero-body">${esc(h.hero.body)}</p><div class="hero-actions">${action('/booking', h.hero.primary)}${textAction('/gallery', h.hero.secondary)}</div>
   </div>${heroPhoto}</div></section>
   <section class="home-intro surface-light queen-esti-section"><div class="container intro-grid"><div class="intro-photo">${photoFrame('introPortrait', { ratio: '4 / 5', label: 'INTROPORTRAIT' })}</div><div class="intro-copy"><p class="eyebrow">${esc(h.intro.eyebrow)}</p><h2 class="type-section">${esc(h.intro.heading)}</h2><p>${esc(h.intro.body)}</p>${textAction('/links', h.intro.action)}</div></div></section>
   <section class="home-frames surface-dark queen-esti-section"><div class="container">${sectionHead(h.gallery.heading, h.gallery.body, textAction('/gallery', h.gallery.action))}<div class="selected-frames">${homeGallery.map((id, index) => photoFrame(id, { button: true, ratio: index === 1 ? '3 / 4' : '4 / 5', className: `selected-frame selected-frame-${index + 1}`, label: id.toUpperCase() })).join('')}</div></div></section>
-  <section class="booking-teaser surface-blush queen-esti-section"><div class="container booking-teaser-grid"><div class="booking-teaser-copy"><p class="eyebrow"><img class="booking-monogram" src="/assets/images/dragon-emblem.png" alt="" width="18" height="24">${esc(h.booking.eyebrow)}</p><h2 class="type-section">${esc(h.booking.heading)}</h2><p>${esc(h.booking.body)}</p>${action('/booking', h.booking.action)}</div><ol class="booking-steps">${h.booking.steps.map((label, i) => `<li><span aria-hidden="true">0${i + 1}</span>${esc(label)}</li>`).join('')}</ol></div></section>
+  <section class="booking-teaser surface-blush queen-esti-section"><div class="container booking-teaser-grid"><div class="booking-teaser-copy"><p class="eyebrow"><img class="booking-monogram" src="/assets/images/queen-esti-logo.webp" alt="" width="36" height="21">${esc(h.booking.eyebrow)}</p><h2 class="type-section">${esc(h.booking.heading)}</h2><p>${esc(h.booking.body)}</p>${action('/booking', h.booking.action)}</div><ol class="booking-steps">${h.booking.steps.map((label, i) => `<li><span aria-hidden="true">0${i + 1}</span>${esc(label)}</li>`).join('')}</ol></div></section>
   <section class="home-links surface-light queen-esti-section"><div class="container">${sectionHead(h.links.heading, h.links.body, textAction('/links', h.links.action))}<div class="destination-panels">${panels}</div></div></section>
   <section class="home-close surface-dark"><div class="container close-inner"><h2 class="type-section">${esc(h.close.heading)}</h2><p>${esc(h.close.body)}</p>${action('/booking', h.close.action)}</div></section>`;
 }

@@ -20,7 +20,7 @@ The supplied `Esti Castle_2026_12_01` photo set is processed into local responsi
 python scripts/prepare-assets.py --source "C:\Users\Nasrallah\Downloads\xbd-downloader\Esti Castle_2026_12_01"
 ```
 
-The production build publishes assigned derivatives from `assets/images/` and never copies source filenames or source photo metadata. The preserved dragon emblem is `assets/images/dragon-emblem.png`.
+The production build publishes assigned derivatives from `assets/images/` and never copies source filenames or source photo metadata. Queen Esti’s copper silhouette logo is `assets/images/queen-esti-logo.webp`.
 
 ## Local preview
 

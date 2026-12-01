@@ -41,12 +41,12 @@ Visitors usually arrive from social media, review selected images, and continue 
 
 - Display name: Queen Esti.
 - Retain the existing site design and most copy, changing the previous creator identity, media, and destinations.
-- Preserve the existing dragon emblem unchanged.
+- Use Queen Esti’s supplied silhouette logo in place of the former dragon emblem.
 - Designs of Desire studio lane: premium creator and local-business web presence; no generic SaaS or corporate template.
 
 ## Evidence on Hand
 
-The source folder `C:\Users\Nasrallah\Downloads\xbd-downloader\Esti Castle_2026_12_01` contains 103 JPEGs. Optimized derivatives are stored in `assets/images/`; the dragon emblem remains at `assets/images/dragon-emblem.png`.
+The source folder `C:\Users\Nasrallah\Downloads\xbd-downloader\Esti Castle_2026_12_01` contains 103 JPEGs. Optimized derivatives are stored in `assets/images/`; the supplied mark is optimized as `assets/images/queen-esti-logo.webp`.
 
 Queen Esti’s destinations supplied for the site:
 

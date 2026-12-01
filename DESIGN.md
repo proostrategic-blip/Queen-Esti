@@ -6,7 +6,7 @@ Brand surface for a premium creator web presence. Preserve the existing mobile-f
 
 ## Art direction
 
-Keep the existing fashion-editorial composition: sharp photographic frames, deliberate negative space, clean rules, a restrained lipstick-red action, and the blush request surface. The supplied Queen Esti photographs and preserved dragon emblem replace the previous creator assets.
+Keep the existing fashion-editorial composition: sharp photographic frames, deliberate negative space, clean rules, a restrained lipstick-red action, and the blush request surface. The supplied Queen Esti photographs and her copper silhouette mark replace the previous creator assets.
 
 ## Tokens
 
@@ -22,4 +22,4 @@ The booking request stays in the browser: Details → Review → Ready to send. 
 
 ## Boundaries
 
-No backend, hosted form, payment processing, analytics SDK, remote font request, invented service, rate, availability claim, testimonial, or confirmation state. The site uses only Queen Esti’s supplied photos, the preserved dragon emblem, and the eight supplied outbound URLs.
+No backend, hosted form, payment processing, analytics SDK, remote font request, invented service, rate, availability claim, testimonial, or confirmation state. The site uses only Queen Esti’s supplied photos, her supplied logo, and the eight supplied outbound URLs.

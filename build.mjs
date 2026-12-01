@@ -35,7 +35,7 @@ await cp(join(root, 'assets', 'fonts', 'Manrope-Variable.woff2'), join(out, 'ass
 await cp(join(root, 'assets', 'fonts', 'OFL-Manrope.txt'), join(out, 'assets', 'fonts', 'OFL-Manrope.txt'));
 await mkdir(join(out, 'assets'), { recursive: true });
 await mkdir(join(out, 'assets', 'images'), { recursive: true });
-await cp(join(root, 'assets', 'images', 'dragon-emblem.png'), join(out, 'assets', 'images', 'dragon-emblem.png'));
+await cp(join(root, 'assets', 'images', 'queen-esti-logo.webp'), join(out, 'assets', 'images', 'queen-esti-logo.webp'));
 
 const publicAssets = manifest.assets
   .filter(asset => asset.ownerApproved === true && asset.published === true && asset.src && asset.alt)
