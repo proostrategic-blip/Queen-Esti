@@ -1,0 +1,5 @@
+# Generated static output and local design evidence
+/dist/
+/node_modules/
+/.impeccable/config.local.json
+/.impeccable/screenshots/

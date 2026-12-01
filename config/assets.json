@@ -1,0 +1,4837 @@
+{
+  "schemaVersion": 1,
+  "originalsIncluded": false,
+  "publishedManifestRule": "Emit only ownerApproved=true, published=true, assigned derivative paths; no private source paths or draft records.",
+  "assets": [
+    {
+      "id": "heroPortrait",
+      "role": "hero",
+      "type": "image",
+      "category": null,
+      "order": 0,
+      "requiredForLaunch": true,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/heroPortrait-1200.webp",
+      "mobileSrc": "/assets/images/heroPortrait-mobile-768.webp",
+      "viewerSrc": "/assets/images/heroPortrait-viewer.webp",
+      "posterSrc": null,
+      "width": 1200,
+      "height": 1400,
+      "variants": [
+        {
+          "src": "/assets/images/heroPortrait-480.webp",
+          "width": 480,
+          "height": 560,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/heroPortrait-768.webp",
+          "width": 768,
+          "height": 896,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/heroPortrait-1200.webp",
+          "width": 1200,
+          "height": 1400,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/heroPortrait-1600.webp",
+          "width": 1600,
+          "height": 1867,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [
+        {
+          "src": "/assets/images/heroPortrait-mobile-480.webp",
+          "width": 480,
+          "height": 600,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/heroPortrait-mobile-768.webp",
+          "width": 768,
+          "height": 960,
+          "type": "image/webp"
+        }
+      ],
+      "alt": "Queen Esti raising her feet toward the camera in an outdoor seating area.",
+      "caption": "",
+      "frameRatioDesktop": "6:7",
+      "frameRatioMobile": "4:5",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 48
+      },
+      "reviewNote": "Queen Esti source photo 054; responsive local WebP derivatives."
+    },
+    {
+      "id": "introPortrait",
+      "role": "intro",
+      "type": "image",
+      "category": null,
+      "order": 0,
+      "requiredForLaunch": true,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/introPortrait-800.webp",
+      "mobileSrc": null,
+      "viewerSrc": "/assets/images/introPortrait-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1000,
+      "variants": [
+        {
+          "src": "/assets/images/introPortrait-400.webp",
+          "width": 400,
+          "height": 500,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/introPortrait-800.webp",
+          "width": 800,
+          "height": 1000,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/introPortrait-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti seated indoors with her feet raised near a soft ottoman.",
+      "caption": "",
+      "frameRatioDesktop": "4:5",
+      "frameRatioMobile": "4:5",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 48
+      },
+      "reviewNote": "Queen Esti source photo 056; responsive local WebP derivatives."
+    },
+    {
+      "id": "galleryLead",
+      "role": "gallery-lead",
+      "type": "image",
+      "category": null,
+      "order": 0,
+      "requiredForLaunch": true,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/galleryLead-1200.webp",
+      "mobileSrc": "/assets/images/galleryLead-mobile-768.webp",
+      "viewerSrc": "/assets/images/galleryLead-viewer.webp",
+      "posterSrc": null,
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "src": "/assets/images/galleryLead-768.webp",
+          "width": 768,
+          "height": 432,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/galleryLead-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/galleryLead-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [
+        {
+          "src": "/assets/images/galleryLead-mobile-480.webp",
+          "width": 480,
+          "height": 600,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/galleryLead-mobile-768.webp",
+          "width": 768,
+          "height": 960,
+          "type": "image/webp"
+        }
+      ],
+      "alt": "Queen Esti posing in a garden seating area.",
+      "caption": "",
+      "frameRatioDesktop": "16:9",
+      "frameRatioMobile": "4:5",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 48
+      },
+      "reviewNote": "Queen Esti source photo 065; responsive local WebP derivatives."
+    },
+    {
+      "id": "esti-001",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 1,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-001-800.webp",
+      "mobileSrc": "/assets/images/esti-001-400.webp",
+      "viewerSrc": "/assets/images/esti-001-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-001-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-001-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 001).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 001; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-002",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 2,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-002-800.webp",
+      "mobileSrc": "/assets/images/esti-002-400.webp",
+      "viewerSrc": "/assets/images/esti-002-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-002-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-002-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 002).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 002; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-003",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 3,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-003-800.webp",
+      "mobileSrc": "/assets/images/esti-003-400.webp",
+      "viewerSrc": "/assets/images/esti-003-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-003-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-003-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 003).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 003; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-004",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 4,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-004-800.webp",
+      "mobileSrc": "/assets/images/esti-004-400.webp",
+      "viewerSrc": "/assets/images/esti-004-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-004-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-004-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 004).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 004; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-005",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 5,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-005-800.webp",
+      "mobileSrc": "/assets/images/esti-005-400.webp",
+      "viewerSrc": "/assets/images/esti-005-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-005-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-005-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 005).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 005; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-006",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 6,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-006-800.webp",
+      "mobileSrc": "/assets/images/esti-006-400.webp",
+      "viewerSrc": "/assets/images/esti-006-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-006-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-006-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 006).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 006; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-007",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 7,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-007-800.webp",
+      "mobileSrc": "/assets/images/esti-007-400.webp",
+      "viewerSrc": "/assets/images/esti-007-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-007-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-007-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 007).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 007; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-008",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 8,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-008-800.webp",
+      "mobileSrc": "/assets/images/esti-008-400.webp",
+      "viewerSrc": "/assets/images/esti-008-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-008-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-008-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 008).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 008; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-009",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 9,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-009-800.webp",
+      "mobileSrc": "/assets/images/esti-009-400.webp",
+      "viewerSrc": "/assets/images/esti-009-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-009-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-009-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 009).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 009; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-010",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 10,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-010-800.webp",
+      "mobileSrc": "/assets/images/esti-010-400.webp",
+      "viewerSrc": "/assets/images/esti-010-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-010-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-010-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 010).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 010; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-011",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 11,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-011-800.webp",
+      "mobileSrc": "/assets/images/esti-011-400.webp",
+      "viewerSrc": "/assets/images/esti-011-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-011-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-011-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 011).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 011; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-012",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 12,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-012-800.webp",
+      "mobileSrc": "/assets/images/esti-012-400.webp",
+      "viewerSrc": "/assets/images/esti-012-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-012-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-012-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 012).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 012; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-013",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 13,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-013-800.webp",
+      "mobileSrc": "/assets/images/esti-013-400.webp",
+      "viewerSrc": "/assets/images/esti-013-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-013-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-013-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 013).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 013; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-014",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 14,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-014-800.webp",
+      "mobileSrc": "/assets/images/esti-014-400.webp",
+      "viewerSrc": "/assets/images/esti-014-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-014-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-014-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 014).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 014; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-015",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 15,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-015-800.webp",
+      "mobileSrc": "/assets/images/esti-015-400.webp",
+      "viewerSrc": "/assets/images/esti-015-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-015-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-015-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 015).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 015; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-016",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 16,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-016-800.webp",
+      "mobileSrc": "/assets/images/esti-016-400.webp",
+      "viewerSrc": "/assets/images/esti-016-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-016-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-016-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 016).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 016; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-017",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 17,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-017-800.webp",
+      "mobileSrc": "/assets/images/esti-017-400.webp",
+      "viewerSrc": "/assets/images/esti-017-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-017-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-017-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 017).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 017; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-018",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 18,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-018-800.webp",
+      "mobileSrc": "/assets/images/esti-018-400.webp",
+      "viewerSrc": "/assets/images/esti-018-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-018-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-018-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 018).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 018; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-019",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 19,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-019-800.webp",
+      "mobileSrc": "/assets/images/esti-019-400.webp",
+      "viewerSrc": "/assets/images/esti-019-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-019-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-019-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 019).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 019; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-020",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 20,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-020-800.webp",
+      "mobileSrc": "/assets/images/esti-020-400.webp",
+      "viewerSrc": "/assets/images/esti-020-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-020-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-020-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 020).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 020; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-021",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 21,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-021-800.webp",
+      "mobileSrc": "/assets/images/esti-021-400.webp",
+      "viewerSrc": "/assets/images/esti-021-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-021-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-021-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 021).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 021; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-022",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 22,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-022-800.webp",
+      "mobileSrc": "/assets/images/esti-022-400.webp",
+      "viewerSrc": "/assets/images/esti-022-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-022-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-022-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 022).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 022; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-023",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 23,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-023-800.webp",
+      "mobileSrc": "/assets/images/esti-023-400.webp",
+      "viewerSrc": "/assets/images/esti-023-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-023-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-023-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 023).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 023; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-024",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 24,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-024-800.webp",
+      "mobileSrc": "/assets/images/esti-024-400.webp",
+      "viewerSrc": "/assets/images/esti-024-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-024-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-024-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 024).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 024; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-025",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 25,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-025-800.webp",
+      "mobileSrc": "/assets/images/esti-025-400.webp",
+      "viewerSrc": "/assets/images/esti-025-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-025-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-025-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 025).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 025; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-026",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 26,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-026-800.webp",
+      "mobileSrc": "/assets/images/esti-026-400.webp",
+      "viewerSrc": "/assets/images/esti-026-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-026-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-026-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 026).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 026; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-027",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 27,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-027-800.webp",
+      "mobileSrc": "/assets/images/esti-027-400.webp",
+      "viewerSrc": "/assets/images/esti-027-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-027-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-027-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 027).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 027; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-028",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 28,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-028-800.webp",
+      "mobileSrc": "/assets/images/esti-028-400.webp",
+      "viewerSrc": "/assets/images/esti-028-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-028-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-028-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 028).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 028; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-029",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 29,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-029-800.webp",
+      "mobileSrc": "/assets/images/esti-029-400.webp",
+      "viewerSrc": "/assets/images/esti-029-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-029-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-029-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 029).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 029; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-030",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 30,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-030-800.webp",
+      "mobileSrc": "/assets/images/esti-030-400.webp",
+      "viewerSrc": "/assets/images/esti-030-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-030-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-030-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 030).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 030; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-031",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 31,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-031-800.webp",
+      "mobileSrc": "/assets/images/esti-031-400.webp",
+      "viewerSrc": "/assets/images/esti-031-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-031-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-031-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 031).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 031; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-032",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 32,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-032-800.webp",
+      "mobileSrc": "/assets/images/esti-032-400.webp",
+      "viewerSrc": "/assets/images/esti-032-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-032-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-032-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet with shoes nearby (photo 032).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 032; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-033",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 33,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-033-800.webp",
+      "mobileSrc": "/assets/images/esti-033-400.webp",
+      "viewerSrc": "/assets/images/esti-033-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-033-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-033-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 033).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 033; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-034",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 34,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-034-800.webp",
+      "mobileSrc": "/assets/images/esti-034-400.webp",
+      "viewerSrc": "/assets/images/esti-034-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-034-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-034-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 034).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 034; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-035",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 35,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-035-800.webp",
+      "mobileSrc": "/assets/images/esti-035-400.webp",
+      "viewerSrc": "/assets/images/esti-035-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-035-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-035-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 035).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 035; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-036",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 36,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-036-800.webp",
+      "mobileSrc": "/assets/images/esti-036-400.webp",
+      "viewerSrc": "/assets/images/esti-036-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-036-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-036-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 036).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 036; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-037",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 37,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-037-800.webp",
+      "mobileSrc": "/assets/images/esti-037-400.webp",
+      "viewerSrc": "/assets/images/esti-037-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-037-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-037-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 037).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 037; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-038",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 38,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-038-800.webp",
+      "mobileSrc": "/assets/images/esti-038-400.webp",
+      "viewerSrc": "/assets/images/esti-038-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-038-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-038-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 038).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 038; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-039",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 39,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-039-800.webp",
+      "mobileSrc": "/assets/images/esti-039-400.webp",
+      "viewerSrc": "/assets/images/esti-039-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-039-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-039-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 039).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 039; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-040",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 40,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-040-800.webp",
+      "mobileSrc": "/assets/images/esti-040-400.webp",
+      "viewerSrc": "/assets/images/esti-040-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-040-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-040-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 040).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 040; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-041",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 41,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-041-800.webp",
+      "mobileSrc": "/assets/images/esti-041-400.webp",
+      "viewerSrc": "/assets/images/esti-041-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-041-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-041-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 041).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 041; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-042",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 42,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-042-800.webp",
+      "mobileSrc": "/assets/images/esti-042-400.webp",
+      "viewerSrc": "/assets/images/esti-042-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-042-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-042-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 042).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 042; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-043",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 43,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-043-800.webp",
+      "mobileSrc": "/assets/images/esti-043-400.webp",
+      "viewerSrc": "/assets/images/esti-043-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-043-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-043-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 043).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 043; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-044",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 44,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-044-800.webp",
+      "mobileSrc": "/assets/images/esti-044-400.webp",
+      "viewerSrc": "/assets/images/esti-044-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-044-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-044-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 044).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 044; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-045",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 45,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-045-800.webp",
+      "mobileSrc": "/assets/images/esti-045-400.webp",
+      "viewerSrc": "/assets/images/esti-045-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-045-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-045-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 045).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 045; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-046",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 46,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-046-800.webp",
+      "mobileSrc": "/assets/images/esti-046-400.webp",
+      "viewerSrc": "/assets/images/esti-046-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-046-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-046-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 046).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 046; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-047",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 47,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-047-800.webp",
+      "mobileSrc": "/assets/images/esti-047-400.webp",
+      "viewerSrc": "/assets/images/esti-047-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-047-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-047-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 047).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 047; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-048",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 48,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-048-800.webp",
+      "mobileSrc": "/assets/images/esti-048-400.webp",
+      "viewerSrc": "/assets/images/esti-048-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-048-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-048-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 048).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 048; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-049",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 49,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-049-800.webp",
+      "mobileSrc": "/assets/images/esti-049-400.webp",
+      "viewerSrc": "/assets/images/esti-049-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-049-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-049-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 049).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 049; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-050",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 50,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-050-800.webp",
+      "mobileSrc": "/assets/images/esti-050-400.webp",
+      "viewerSrc": "/assets/images/esti-050-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-050-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-050-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 050).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 050; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-051",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 51,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-051-800.webp",
+      "mobileSrc": "/assets/images/esti-051-400.webp",
+      "viewerSrc": "/assets/images/esti-051-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-051-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-051-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 051).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 051; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-052",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 52,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-052-800.webp",
+      "mobileSrc": "/assets/images/esti-052-400.webp",
+      "viewerSrc": "/assets/images/esti-052-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-052-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-052-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 052).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 052; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-053",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 53,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-053-800.webp",
+      "mobileSrc": "/assets/images/esti-053-400.webp",
+      "viewerSrc": "/assets/images/esti-053-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-053-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-053-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 053).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 053; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-054",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 54,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-054-800.webp",
+      "mobileSrc": "/assets/images/esti-054-400.webp",
+      "viewerSrc": "/assets/images/esti-054-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-054-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-054-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 054).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 054; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-055",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 55,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-055-800.webp",
+      "mobileSrc": "/assets/images/esti-055-400.webp",
+      "viewerSrc": "/assets/images/esti-055-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-055-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-055-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 055).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 055; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-056",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 56,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-056-800.webp",
+      "mobileSrc": "/assets/images/esti-056-400.webp",
+      "viewerSrc": "/assets/images/esti-056-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-056-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-056-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 056).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 056; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-057",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 57,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-057-800.webp",
+      "mobileSrc": "/assets/images/esti-057-400.webp",
+      "viewerSrc": "/assets/images/esti-057-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-057-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-057-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 057).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 057; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-058",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 58,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-058-800.webp",
+      "mobileSrc": "/assets/images/esti-058-400.webp",
+      "viewerSrc": "/assets/images/esti-058-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-058-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-058-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet with shoes nearby (photo 058).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 058; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-059",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 59,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-059-800.webp",
+      "mobileSrc": "/assets/images/esti-059-400.webp",
+      "viewerSrc": "/assets/images/esti-059-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-059-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-059-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 059).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 059; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-060",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 60,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-060-800.webp",
+      "mobileSrc": "/assets/images/esti-060-400.webp",
+      "viewerSrc": "/assets/images/esti-060-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-060-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-060-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 060).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 060; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-061",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 61,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-061-800.webp",
+      "mobileSrc": "/assets/images/esti-061-400.webp",
+      "viewerSrc": "/assets/images/esti-061-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-061-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-061-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 061).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 061; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-062",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 62,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-062-800.webp",
+      "mobileSrc": "/assets/images/esti-062-400.webp",
+      "viewerSrc": "/assets/images/esti-062-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-062-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-062-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 062).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 062; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-063",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 63,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-063-800.webp",
+      "mobileSrc": "/assets/images/esti-063-400.webp",
+      "viewerSrc": "/assets/images/esti-063-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-063-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-063-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 063).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 063; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-064",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 64,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-064-800.webp",
+      "mobileSrc": "/assets/images/esti-064-400.webp",
+      "viewerSrc": "/assets/images/esti-064-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-064-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-064-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet with shoes nearby (photo 064).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 064; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-065",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 65,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-065-800.webp",
+      "mobileSrc": "/assets/images/esti-065-400.webp",
+      "viewerSrc": "/assets/images/esti-065-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-065-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-065-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 065).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 065; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-066",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 66,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-066-800.webp",
+      "mobileSrc": "/assets/images/esti-066-400.webp",
+      "viewerSrc": "/assets/images/esti-066-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-066-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-066-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 066).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 066; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-067",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 67,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-067-800.webp",
+      "mobileSrc": "/assets/images/esti-067-400.webp",
+      "viewerSrc": "/assets/images/esti-067-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-067-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-067-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 067).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 067; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-068",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 68,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-068-800.webp",
+      "mobileSrc": "/assets/images/esti-068-400.webp",
+      "viewerSrc": "/assets/images/esti-068-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-068-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-068-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 068).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 068; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-069",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 69,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-069-800.webp",
+      "mobileSrc": "/assets/images/esti-069-400.webp",
+      "viewerSrc": "/assets/images/esti-069-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-069-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-069-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 069).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 069; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-070",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 70,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-070-800.webp",
+      "mobileSrc": "/assets/images/esti-070-400.webp",
+      "viewerSrc": "/assets/images/esti-070-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-070-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-070-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 070).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 070; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-071",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 71,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-071-800.webp",
+      "mobileSrc": "/assets/images/esti-071-400.webp",
+      "viewerSrc": "/assets/images/esti-071-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-071-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-071-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 071).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 071; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-072",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 72,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-072-800.webp",
+      "mobileSrc": "/assets/images/esti-072-400.webp",
+      "viewerSrc": "/assets/images/esti-072-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-072-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-072-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 072).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 072; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-073",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 73,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-073-800.webp",
+      "mobileSrc": "/assets/images/esti-073-400.webp",
+      "viewerSrc": "/assets/images/esti-073-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-073-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-073-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 073).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 073; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-074",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 74,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-074-800.webp",
+      "mobileSrc": "/assets/images/esti-074-400.webp",
+      "viewerSrc": "/assets/images/esti-074-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-074-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-074-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 074).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 074; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-075",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 75,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-075-800.webp",
+      "mobileSrc": "/assets/images/esti-075-400.webp",
+      "viewerSrc": "/assets/images/esti-075-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-075-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-075-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 075).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 075; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-076",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 76,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-076-800.webp",
+      "mobileSrc": "/assets/images/esti-076-400.webp",
+      "viewerSrc": "/assets/images/esti-076-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-076-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-076-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 076).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 076; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-077",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 77,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-077-800.webp",
+      "mobileSrc": "/assets/images/esti-077-400.webp",
+      "viewerSrc": "/assets/images/esti-077-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-077-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-077-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 077).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 077; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-078",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 78,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-078-800.webp",
+      "mobileSrc": "/assets/images/esti-078-400.webp",
+      "viewerSrc": "/assets/images/esti-078-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-078-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-078-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 078).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 078; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-079",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 79,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-079-800.webp",
+      "mobileSrc": "/assets/images/esti-079-400.webp",
+      "viewerSrc": "/assets/images/esti-079-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-079-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-079-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a car setting (photo 079).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 079; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-080",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 80,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-080-800.webp",
+      "mobileSrc": "/assets/images/esti-080-400.webp",
+      "viewerSrc": "/assets/images/esti-080-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-080-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-080-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 080).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 080; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-081",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 81,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-081-800.webp",
+      "mobileSrc": "/assets/images/esti-081-400.webp",
+      "viewerSrc": "/assets/images/esti-081-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-081-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-081-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 081).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 081; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-082",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 82,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-082-800.webp",
+      "mobileSrc": "/assets/images/esti-082-400.webp",
+      "viewerSrc": "/assets/images/esti-082-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-082-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-082-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 082).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 082; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-083",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 83,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-083-800.webp",
+      "mobileSrc": "/assets/images/esti-083-400.webp",
+      "viewerSrc": "/assets/images/esti-083-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-083-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-083-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in an outdoor setting (photo 083).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 083; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-084",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 84,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-084-800.webp",
+      "mobileSrc": "/assets/images/esti-084-400.webp",
+      "viewerSrc": "/assets/images/esti-084-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-084-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-084-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 084).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 084; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-085",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 85,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-085-800.webp",
+      "mobileSrc": "/assets/images/esti-085-400.webp",
+      "viewerSrc": "/assets/images/esti-085-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-085-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-085-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 085).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 085; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-086",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 86,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-086-800.webp",
+      "mobileSrc": "/assets/images/esti-086-400.webp",
+      "viewerSrc": "/assets/images/esti-086-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-086-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-086-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 086).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 086; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-087",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 87,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-087-800.webp",
+      "mobileSrc": "/assets/images/esti-087-400.webp",
+      "viewerSrc": "/assets/images/esti-087-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-087-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-087-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 087).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 087; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-088",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 88,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-088-800.webp",
+      "mobileSrc": "/assets/images/esti-088-400.webp",
+      "viewerSrc": "/assets/images/esti-088-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-088-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-088-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 088).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 088; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-089",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 89,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-089-800.webp",
+      "mobileSrc": "/assets/images/esti-089-400.webp",
+      "viewerSrc": "/assets/images/esti-089-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-089-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-089-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 089).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 089; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-090",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 90,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-090-800.webp",
+      "mobileSrc": "/assets/images/esti-090-400.webp",
+      "viewerSrc": "/assets/images/esti-090-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-090-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-090-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 090).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 090; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-091",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 91,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-091-800.webp",
+      "mobileSrc": "/assets/images/esti-091-400.webp",
+      "viewerSrc": "/assets/images/esti-091-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-091-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-091-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 091).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 091; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-092",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 92,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-092-800.webp",
+      "mobileSrc": "/assets/images/esti-092-400.webp",
+      "viewerSrc": "/assets/images/esti-092-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-092-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-092-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 092).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 092; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-093",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 93,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-093-800.webp",
+      "mobileSrc": "/assets/images/esti-093-400.webp",
+      "viewerSrc": "/assets/images/esti-093-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-093-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-093-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 093).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 093; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-094",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 94,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-094-800.webp",
+      "mobileSrc": "/assets/images/esti-094-400.webp",
+      "viewerSrc": "/assets/images/esti-094-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-094-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-094-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 094).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 094; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-095",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 95,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-095-800.webp",
+      "mobileSrc": "/assets/images/esti-095-400.webp",
+      "viewerSrc": "/assets/images/esti-095-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-095-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-095-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 095).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 095; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-096",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 96,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-096-800.webp",
+      "mobileSrc": "/assets/images/esti-096-400.webp",
+      "viewerSrc": "/assets/images/esti-096-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-096-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-096-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 096).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 096; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-097",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 97,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-097-800.webp",
+      "mobileSrc": "/assets/images/esti-097-400.webp",
+      "viewerSrc": "/assets/images/esti-097-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-097-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-097-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 097).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 097; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-098",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 98,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-098-800.webp",
+      "mobileSrc": "/assets/images/esti-098-400.webp",
+      "viewerSrc": "/assets/images/esti-098-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-098-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-098-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 098).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 098; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-099",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 99,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-099-800.webp",
+      "mobileSrc": "/assets/images/esti-099-400.webp",
+      "viewerSrc": "/assets/images/esti-099-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-099-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-099-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 099).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 099; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-100",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 100,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-100-800.webp",
+      "mobileSrc": "/assets/images/esti-100-400.webp",
+      "viewerSrc": "/assets/images/esti-100-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-100-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-100-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 100).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 100; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-101",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 101,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-101-800.webp",
+      "mobileSrc": "/assets/images/esti-101-400.webp",
+      "viewerSrc": "/assets/images/esti-101-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-101-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-101-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 101).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 101; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-102",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 102,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-102-800.webp",
+      "mobileSrc": "/assets/images/esti-102-400.webp",
+      "viewerSrc": "/assets/images/esti-102-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-102-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-102-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a home-studio pose (photo 102).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 102; lazy-loaded optimized WebP preview."
+    },
+    {
+      "id": "esti-103",
+      "role": "gallery-grid",
+      "type": "image",
+      "category": "portraits",
+      "order": 103,
+      "requiredForLaunch": false,
+      "published": true,
+      "ownerApproved": true,
+      "sourceOriginal": null,
+      "src": "/assets/images/esti-103-800.webp",
+      "mobileSrc": "/assets/images/esti-103-400.webp",
+      "viewerSrc": "/assets/images/esti-103-viewer.webp",
+      "posterSrc": null,
+      "width": 800,
+      "height": 1067,
+      "variants": [
+        {
+          "src": "/assets/images/esti-103-400.webp",
+          "width": 400,
+          "height": 533,
+          "type": "image/webp"
+        },
+        {
+          "src": "/assets/images/esti-103-800.webp",
+          "width": 800,
+          "height": 1067,
+          "type": "image/webp"
+        }
+      ],
+      "mobileVariants": [],
+      "alt": "Queen Esti’s feet in a close-up pose (photo 103).",
+      "caption": "",
+      "frameRatioDesktop": "3:4",
+      "frameRatioMobile": "3:4",
+      "focalPointDesktop": {
+        "x": 50,
+        "y": 50
+      },
+      "focalPointMobile": {
+        "x": 50,
+        "y": 50
+      },
+      "reviewNote": "Queen Esti source photo 103; lazy-loaded optimized WebP preview."
+    }
+  ],
+  "socialShare": {
+    "id": "socialShare",
+    "providedInPackage": "Queen Esti source photo 054",
+    "publicPath": "/assets/images/heroPortrait-1200.webp",
+    "width": 1200,
+    "height": 1400,
+    "alt": "Queen Esti official website",
+    "type": "brand-graphic",
+    "usesPersonPhoto": true
+  }
+}
